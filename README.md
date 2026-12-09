@@ -70,4 +70,4 @@ EchoVerse/
 **Vivek Bairi** · [GitHub](https://github.com/vivekbairi2912)
 
 ---
-*Built as an exploration of AI, OCR, and speech technologies for accessible reading.*
+*Built as a · [LinkedIn](https://www.linkedin.com/in/bairi-vivek-342944374)n exploration of AI, OCR, and speech technologies for accessible reading.*
